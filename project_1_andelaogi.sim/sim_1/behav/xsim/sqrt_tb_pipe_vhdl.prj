@@ -1,7 +1,0 @@
-# compile vhdl design source files
-vhdl xil_defaultlib  \
-"../../../../project_1_andelaogi.srcs/sources_1/new/sqrt.vhd" \
-"../../../../project_1_andelaogi.srcs/sim_1/new/sqrt_tb_pipe.vhd" \
-
-# Do not sort compile order
-nosort

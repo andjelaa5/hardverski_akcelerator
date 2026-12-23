@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+Note: KRAJ testa deljenja (41/32/32): testova 1000, gresaka 0
+Time: 340030 ns  Iteration: 0  Process: /div_tb/stim_proc  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd

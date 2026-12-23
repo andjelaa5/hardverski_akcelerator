@@ -1,2 +1,4 @@
-INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/sqrt_tb_pipe.vhd" into library xil_defaultlib
-INFO: [VRFC 10-3107] analyzing entity 'sqrt_tb_pipe'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sources_1/new/div.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'div'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'div_tb'
