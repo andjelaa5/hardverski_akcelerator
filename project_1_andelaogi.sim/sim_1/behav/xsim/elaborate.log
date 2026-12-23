@@ -1,0 +1,17 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot sqrt_tb_pipe_behav xil_defaultlib.sqrt_tb_pipe -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.math_real
+Compiling architecture behavioral_sqrt_pipelined of entity xil_defaultlib.sqrt [\sqrt(g_in_bw=15,g_out_bw=12,g_o...]
+Compiling architecture test of entity xil_defaultlib.sqrt_tb_pipe
+Built simulation snapshot sqrt_tb_pipe_behav
