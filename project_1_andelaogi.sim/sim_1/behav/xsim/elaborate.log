@@ -11,6 +11,6 @@ Compiling package std.standard
 Compiling package std.textio
 Compiling package ieee.std_logic_1164
 Compiling package ieee.numeric_std
-Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [div_default]
+Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [\div(g_dividend_bw=10,g_divisor_...]
 Compiling architecture test of entity xil_defaultlib.div_tb
 Built simulation snapshot div_tb_behav

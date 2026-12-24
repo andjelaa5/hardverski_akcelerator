@@ -23,7 +23,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log sqrt_ooc_pipe.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sqrt_ooc_pipe.tcl" );
+         "-log div_ooc_pipe.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source div_ooc_pipe.tcl" );
 
 
 

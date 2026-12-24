@@ -57,7 +57,7 @@
     <Option Name="IPUserFilesDir" Val="$PIPUSERFILESDIR"/>
     <Option Name="IPStaticSourceDir" Val="$PIPUSERFILESDIR/ipstatic"/>
     <Option Name="EnableBDX" Val="FALSE"/>
-    <Option Name="WTXSimLaunchSim" Val="7"/>
+    <Option Name="WTXSimLaunchSim" Val="14"/>
     <Option Name="WTModelSimLaunchSim" Val="0"/>
     <Option Name="WTQuestaLaunchSim" Val="0"/>
     <Option Name="WTIesLaunchSim" Val="0"/>
@@ -88,19 +88,26 @@
   <FileSets Version="1" Minor="31">
     <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
       <Filter Type="Srcs"/>
+      <File Path="$PSRCDIR/sources_1/new/div.vhd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/div_ooc_top.vhd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/new/sqrt.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
       <File Path="$PSRCDIR/sources_1/new/sqrt_ooc_top.vhd">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/div.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -109,7 +116,7 @@
       </File>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
-        <Option Name="TopModule" Val="sqrt_ooc_pipe"/>
+        <Option Name="TopModule" Val="div_ooc_pipe"/>
         <Option Name="dataflowViewerSettings" Val="min_width=16"/>
       </Config>
     </FileSet>
@@ -129,6 +136,13 @@
       <Filter Type="Srcs"/>
       <File Path="$PSRCDIR/sim_1/new/div_tb.vhd">
         <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/div_tb_pipe.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
@@ -153,16 +167,15 @@
       <File Path="$PPRDIR/../Desktop/sqrt_input_16_16_8.txt"/>
       <File Path="$PPRDIR/../Desktop/sqrt_input_15_12_4.txt"/>
       <File Path="$PPRDIR/../Desktop/sqrt_output_15_12_4.txt"/>
-      <File Path="$PSRCDIR/sim_1/new/div_tb_pipe.vhd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PPRDIR/../Desktop/projekat_26_27/hdl/sim_fajlovi/div_quotient.txt"/>
       <File Path="$PPRDIR/../Desktop/projekat_26_27/hdl/sim_fajlovi/div_divisor.txt"/>
       <File Path="$PPRDIR/../Desktop/projekat_26_27/hdl/sim_fajlovi/div_dividend.txt"/>
+      <File Path="$PPRDIR/../Desktop/div_divisor_8_4_4.txt"/>
+      <File Path="$PPRDIR/../Desktop/div_dividend_10_4_6.txt"/>
+      <File Path="$PPRDIR/../Desktop/div_quotient_10_4_6..txt"/>
+      <File Path="$PPRDIR/../Desktop/div_quotient_8_4_4.txt"/>
+      <File Path="$PPRDIR/../Desktop/div_dividend_8_4_4.txt"/>
+      <File Path="$PPRDIR/../Desktop/div_divisor_10_4_6..txt"/>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
         <Option Name="TopModule" Val="div_tb"/>

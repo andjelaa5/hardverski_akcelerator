@@ -25,7 +25,7 @@ eval( EAInclude(ISEJScriptLib) );
 // pre-commands:
 ISETouchFile( "init_design", "begin" );
 ISEStep( "vivado",
-         "-log sqrt_ooc_pipe.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source sqrt_ooc_pipe.tcl -notrace" );
+         "-log div_ooc_pipe.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source div_ooc_pipe.tcl -notrace" );
 
 
 

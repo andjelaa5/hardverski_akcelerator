@@ -2,10 +2,10 @@
 # Vivado v2022.2 (64-bit)
 # SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
 # IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
-# Start of session at: Wed Dec 23 14:15:49 2026
-# Process ID: 6600
+# Start of session at: Thu Dec 24 12:12:36 2026
+# Process ID: 15292
 # Current directory: C:/Users/Korisnik/project_1_andelaogi
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent12784 C:\Users\Korisnik\project_1_andelaogi\project_1_andelaogi.xpr
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent3244 C:\Users\Korisnik\project_1_andelaogi\project_1_andelaogi.xpr
 # Log file: C:/Users/Korisnik/project_1_andelaogi/vivado.log
 # Journal file: C:/Users/Korisnik/project_1_andelaogi\vivado.jou
 # Running On: DESKTOP-SFI3V8V, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 12, Host memory: 16387 MB
@@ -83,92 +83,8 @@ Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
-open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:05 . Memory (MB): peak = 1093.207 ; gain = 306.039
+open_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:09 . Memory (MB): peak = 1113.590 ; gain = 321.234
 update_compile_order -fileset sources_1
-reset_run synth_1
-INFO: [Project 1-1160] Copying file C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.runs/synth_1/sqrt.dcp to C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/utils_1/imports/synth_1 and adding it to utils fileset
-launch_runs synth_1 -jobs 6
-[Wed Dec 23 14:16:26 2026] Launched synth_1...
-Run output will be captured here: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.runs/synth_1/runme.log
-launch_runs impl_1 -jobs 6
-[Wed Dec 23 14:17:11 2026] Launched impl_1...
-Run output will be captured here: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.runs/impl_1/runme.log
-open_run impl_1
-INFO: [Device 21-403] Loading part xc7z010iclg225-1L
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1480.129 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 10 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-INFO: [Project 1-479] Netlist was created with Vivado 2022.2
-INFO: [Project 1-570] Preparing netlist for logic optimization
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-Reading XDEF placement.
-Reading placer database...
-Reading XDEF routing.
-Read XDEF Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2162.840 ; gain = 0.000
-Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2162.840 ; gain = 0.000
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2162.840 ; gain = 0.000
-INFO: [Project 1-111] Unisim Transformation Summary:
-No Unisim elements were transformed.
-
-open_run: Time (s): cpu = 00:00:16 ; elapsed = 00:00:12 . Memory (MB): peak = 2264.137 ; gain = 1135.777
-report_utilization -name utilization_1
-report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
-INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
-INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
-WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
-Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
-set_property top sqrt_ooc_pipe [current_fileset]
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/utils_1/imports/synth_1/sqrt.dcp with file C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.runs/synth_1/sqrt_ooc_seq.dcp
-launch_runs synth_1 -jobs 6
-[Wed Dec 23 14:30:15 2026] Launched synth_1...
-Run output will be captured here: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.runs/synth_1/runme.log
-launch_runs impl_1 -jobs 6
-[Wed Dec 23 14:33:03 2026] Launched impl_1...
-Run output will be captured here: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.runs/impl_1/runme.log
-refresh_design
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2317.113 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 213 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-WARNING: [Netlist 29-101] Netlist 'sqrt_ooc_pipe' is not ideal for floorplanning, since the cellview 'sqrt_behavioral_sqrt_pipelined' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
-INFO: [Project 1-479] Netlist was created with Vivado 2022.2
-INFO: [Project 1-570] Preparing netlist for logic optimization
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-Reading XDEF placement.
-Reading placer database...
-Reading XDEF routing.
-Read XDEF Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.095 . Memory (MB): peak = 2317.113 ; gain = 0.000
-Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.095 . Memory (MB): peak = 2317.113 ; gain = 0.000
-report_utilization -name utilization_1
-report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
-INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
-INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
-WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
-Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
-close [ open C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sources_1/new/div.vhd w ]
-add_files C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sources_1/new/div.vhd
-update_compile_order -fileset sources_1
-set_property SOURCE_SET sources_1 [get_filesets sim_1]
-close [ open C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd w ]
-add_files -fileset sim_1 C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
-update_compile_order -fileset sim_1
-set_property SOURCE_SET sources_1 [get_filesets sim_1]
-close [ open C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb_pipe.vhd w ]
-add_files -fileset sim_1 C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb_pipe.vhd
-update_compile_order -fileset sim_1
-set_property SOURCE_SET sources_1 [get_filesets sim_1]
-add_files -fileset sim_1 -norecurse {C:/Users/Korisnik/Desktop/projekat_26_27/hdl/sim_fajlovi/div_quotient.txt C:/Users/Korisnik/Desktop/projekat_26_27/hdl/sim_fajlovi/div_divisor.txt C:/Users/Korisnik/Desktop/projekat_26_27/hdl/sim_fajlovi/div_dividend.txt}
-set_property top div_tb [get_filesets sim_1]
-set_property top_lib xil_defaultlib [get_filesets sim_1]
-update_compile_order -fileset sim_1
 launch_simulation
 Command: launch_simulation 
 INFO: [Vivado 12-12493] Simulation top is 'div_tb'
@@ -187,13 +103,17 @@ INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_a
 INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient.txt'
 INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor.txt'
 INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_10_4_6.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_10_4_6..txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_10_4_6..txt'
 INFO: [USF-XSim-97] Finding global include files...
 INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
 INFO: [USF-XSim-2] XSim::Compile design
 INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
 "xvhdl --incr --relax -prj div_tb_vhdl.prj"
-INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sources_1/new/div.vhd" into library xil_defaultlib
-INFO: [VRFC 10-3107] analyzing entity 'div'
 INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd" into library xil_defaultlib
 INFO: [VRFC 10-3107] analyzing entity 'div_tb'
 INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
@@ -216,7 +136,244 @@ Compiling package ieee.numeric_std
 Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [div_default]
 Compiling architecture test of entity xil_defaultlib.div_tb
 Built simulation snapshot div_tb_behav
-INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "div_tb_behav -key {Behavioral:sim_1:Functional:div_tb} -tclbatch {div_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source div_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ERROR: File div_dividend_10_4_8.txt is not open. Cannot call endfile on it
+Time: 30 ns  Iteration: 0  Process: /div_tb/stim_proc
+  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
+
+HDL Line: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd:93
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'div_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:09 ; elapsed = 00:00:08 . Memory (MB): peak = 1158.137 ; gain = 31.449
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'div_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'div_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_10_4_6.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_10_4_6..txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_10_4_6..txt'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj div_tb_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'div_tb'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [\div(g_dividend_bw=10,g_divisor_...]
+Compiling architecture test of entity xil_defaultlib.div_tb
+Built simulation snapshot div_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "div_tb_behav -key {Behavioral:sim_1:Functional:div_tb} -tclbatch {div_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source div_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ERROR: File div_divisor_10_4_6.txt could not be opened.
+Time: 30 ns  Iteration: 0  Process: /div_tb/stim_proc
+  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
+
+HDL Line: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd:95
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'div_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1167.391 ; gain = 9.254
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'div_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'div_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_10_4_6.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_10_4_6..txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_10_4_6..txt'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj div_tb_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'div_tb'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [\div(g_dividend_bw=10,g_divisor_...]
+Compiling architecture test of entity xil_defaultlib.div_tb
+Built simulation snapshot div_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "div_tb_behav -key {Behavioral:sim_1:Functional:div_tb} -tclbatch {div_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source div_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ERROR: File div_dividend_10_4_6..txt is not open. Cannot call endfile on it
+Time: 30 ns  Iteration: 0  Process: /div_tb/stim_proc
+  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
+
+HDL Line: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd:93
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'div_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1168.285 ; gain = 0.895
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'div_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'div_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_10_4_6.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_10_4_6..txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_10_4_6..txt'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj div_tb_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'div_tb'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [\div(g_dividend_bw=8,g_divisor_b...]
+Compiling architecture test of entity xil_defaultlib.div_tb
+Built simulation snapshot div_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
 INFO: [USF-XSim-4] XSim::Simulate design
 INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
 INFO: [USF-XSim-98] *** Running xsim
@@ -236,11 +393,88 @@ source div_tb.tcl
 # run 1000ns
 INFO: [USF-XSim-96] XSim completed. Design snapshot 'div_tb_behav' loaded.
 INFO: [USF-XSim-97] XSim simulation ran for 1000ns
-launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:09 . Memory (MB): peak = 3079.723 ; gain = 0.000
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1168.285 ; gain = 0.000
 run all
-Note: KRAJ testa deljenja (41/32/32): testova 1000, gresaka 0
-Time: 340030 ns  Iteration: 0  Process: /div_tb/stim_proc  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
+Note: KRAJ testa deljenja (8/4/4): testova 999, gresaka 0
+Time: 59970 ns  Iteration: 0  Process: /div_tb/stim_proc  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'div_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'div_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_30_23_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_16_16_8.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_input_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/sqrt_output_15_12_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_10_4_6.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_10_4_6..txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_quotient_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_dividend_8_4_4.txt'
+INFO: [SIM-utils-43] Exported 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim/div_divisor_10_4_6..txt'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj div_tb_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'div_tb'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot div_tb_behav xil_defaultlib.div_tb -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture behavioral_div_seq of entity xil_defaultlib.div [\div(g_dividend_bw=10,g_divisor_...]
+Compiling architecture test of entity xil_defaultlib.div_tb
+Built simulation snapshot div_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "div_tb_behav -key {Behavioral:sim_1:Functional:div_tb} -tclbatch {div_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source div_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'div_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1179.145 ; gain = 3.535
+run all
+Note: KRAJ testa deljenja (10/4/6): testova 999, gresaka 0
+Time: 79950 ns  Iteration: 0  Process: /div_tb/stim_proc  File: C:/Users/Korisnik/project_1_andelaogi/project_1_andelaogi.srcs/sim_1/new/div_tb.vhd
 close_sim
 INFO: [Simtcl 6-16] Simulation closed
 exit
-INFO: [Common 17-206] Exiting Vivado at Wed Dec 23 16:07:51 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 14:31:13 2026...

@@ -40,4 +40,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log sqrt_ooc_pipe.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sqrt_ooc_pipe.tcl
+EAStep vivado -log div_ooc_pipe.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source div_ooc_pipe.tcl

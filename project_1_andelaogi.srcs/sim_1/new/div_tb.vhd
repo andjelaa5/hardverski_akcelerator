@@ -9,9 +9,9 @@ end div_tb;
 architecture Test of div_tb is
 
     -- Podesi ove konstante prema kombinaciji generika koja se testira
-    constant C_DIVIDEND_BW : integer := 41; -- Broj bita deljenika
-    constant C_DIVISOR_BW  : integer := 32; -- Broj bita delioca
-    constant C_QUOT_BW     : integer := 32; -- Broj bita kolicnika
+    constant C_DIVIDEND_BW : integer := 10; -- Broj bita deljenika
+    constant C_DIVISOR_BW  : integer := 4; -- Broj bita delioca
+    constant C_QUOT_BW     : integer := 6; -- Broj bita kolicnika
     constant C_CLK_PERIOD  : time := 10 ns;
 
     -- Signali za interfejs
@@ -81,9 +81,9 @@ begin
         variable v_count   : integer := 0;
     begin
         -- ne zaboravite da dodate fajlove kao Simulation Sources
-        file_open(n_file,   "div_dividend.txt", read_mode);
-        file_open(d_file,   "div_divisor.txt", read_mode);
-        file_open(ref_file, "div_quotient.txt", read_mode);
+        file_open(n_file,   "div_dividend_10_4_6.txt", read_mode);
+        file_open(d_file,   "div_divisor_10_4_6..txt", read_mode);
+        file_open(ref_file, "div_quotient_10_4_6..txt", read_mode);
         -- Inicijalni reset
         reset <= '1';
         wait for C_CLK_PERIOD*2;

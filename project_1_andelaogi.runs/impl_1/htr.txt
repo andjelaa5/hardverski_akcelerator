@@ -6,4 +6,4 @@ REM          to be invoked for Vivado to track run status.
 REM Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 REM
 
-vivado -log sqrt_ooc_pipe.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source sqrt_ooc_pipe.tcl -notrace
+vivado -log div_ooc_pipe.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source div_ooc_pipe.tcl -notrace

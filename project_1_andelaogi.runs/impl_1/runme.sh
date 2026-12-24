@@ -42,6 +42,6 @@ EAStep()
 
 # pre-commands:
 /bin/touch .init_design.begin.rst
-EAStep vivado -log sqrt_ooc_pipe.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source sqrt_ooc_pipe.tcl -notrace
+EAStep vivado -log div_ooc_pipe.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source div_ooc_pipe.tcl -notrace
 
 
